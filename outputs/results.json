@@ -1,0 +1,1508 @@
+{
+  "acp": {
+    "summary": {
+      "tests": 25,
+      "correlations": 7,
+      "regression_t": 5,
+      "regression_f": 2,
+      "experiment2_f": 11,
+      "inconsistent_p": [
+        "experience-reasoning"
+      ],
+      "experiment2_eta_consistent": 10
+    },
+    "A1_correlation": {
+      "r": 0.133,
+      "n": 111,
+      "df": 109,
+      "reported": "p < .05",
+      "two_tailed": 0.1640525394,
+      "one_tailed": 0.0820262697,
+      "rounding_range": [
+        0.1624589548,
+        0.1656577092
+      ],
+      "critical_r_two_tailed": 0.1865070844,
+      "minimum_n_for_two_tailed_significance": 218
+    },
+    "A2_cohens_d": {
+      "high_mean": 15.21,
+      "high_sd": 1.76,
+      "low_mean": 10.143,
+      "low_sd": 1.43,
+      "group_sizes": [
+        14,
+        14
+      ],
+      "reported_d": 1.418,
+      "pooled_sd": 1.6035117711,
+      "d_from_means_sds": 3.1599393852,
+      "d_rounding_range": [
+        3.1467492809,
+        3.1732112386
+      ],
+      "d_from_F": 2.8354389935,
+      "half_d_from_F": 1.4177194967,
+      "half_d_from_means_sds": 1.5799696926,
+      "ratio_to_d_from_F": 0.5000989276,
+      "other_between_group_d": {
+        "condition": "16 bathers",
+        "reported": 0.339,
+        "calculated": 0.3390363856,
+        "rounding_range": [
+          0.325443916,
+          0.3527886192
+        ]
+      }
+    },
+    "A3_partial_eta": {
+      "reported_f": "F(10,250)=1.666",
+      "reported_eta": 0.031,
+      "calculated_eta": 0.0624765619,
+      "eta_rounding_range": [
+        0.0624589826,
+        0.0624941406
+      ],
+      "half_calculated_eta": 0.031238281,
+      "calculated_p": 0.0891541871,
+      "sphericity_invariance": [
+        0.0624765619,
+        0.0624765619,
+        0.0624765619,
+        0.0624765619
+      ]
+    },
+    "A4_degrees_of_freedom": {
+      "participants": 28,
+      "unadjusted_residual_df": 26,
+      "adjusted_residual_df": 25,
+      "interactions": [
+        {
+          "label": "WMC x time",
+          "test": "F(10,260)=3.806",
+          "df1": 10,
+          "df2": 260,
+          "F": 3.806,
+          "reported_p": "< .001",
+          "p": 8.22792e-05,
+          "p_range": [
+            8.21352e-05,
+            8.24236e-05
+          ],
+          "p_ok": true,
+          "reported_eta": ".128",
+          "eta": 0.1276924109,
+          "eta_range": [
+            0.1276777776,
+            0.1277070438
+          ],
+          "eta_ok": true,
+          "residual_df_per_numerator_df": 26.0,
+          "covariate_adjusted_df2": 250,
+          "eta_with_covariate_adjusted_df": 0.1321252517,
+          "p_with_covariate_adjusted_df": 8.46813e-05
+        },
+        {
+          "label": "WMC x bather",
+          "test": "F(2,52)=26.774",
+          "df1": 2,
+          "df2": 52,
+          "F": 26.774,
+          "reported_p": "< .001",
+          "p": 1.01e-08,
+          "p_range": [
+            1.01e-08,
+            1.02e-08
+          ],
+          "p_ok": true,
+          "reported_eta": ".507",
+          "eta": 0.5073331565,
+          "eta_range": [
+            0.5073284887,
+            0.5073378241
+          ],
+          "eta_ok": true,
+          "residual_df_per_numerator_df": 26.0,
+          "covariate_adjusted_df2": 50,
+          "eta_with_covariate_adjusted_df": 0.5171321513,
+          "p_with_covariate_adjusted_df": 1.25e-08
+        },
+        {
+          "label": "time x bather",
+          "test": "F(20,520)=5.516",
+          "df1": 20,
+          "df2": 520,
+          "F": 5.516,
+          "reported_p": "< .001",
+          "p": 0.0,
+          "p_range": [
+            0.0,
+            0.0
+          ],
+          "p_ok": true,
+          "reported_eta": ".175",
+          "eta": 0.1750222109,
+          "eta_range": [
+            0.1750091225,
+            0.175035299
+          ],
+          "eta_ok": true,
+          "residual_df_per_numerator_df": 26.0,
+          "covariate_adjusted_df2": 500,
+          "eta_with_covariate_adjusted_df": 0.1807576353,
+          "p_with_covariate_adjusted_df": 0.0
+        },
+        {
+          "label": "three-way",
+          "test": "F(20,520)=2.390",
+          "df1": 20,
+          "df2": 520,
+          "F": 2.39,
+          "reported_p": "< .001",
+          "p": 0.000685312,
+          "p_range": [
+            0.0006832863,
+            0.0006873436
+          ],
+          "p_ok": true,
+          "reported_eta": ".084",
+          "eta": 0.084184572,
+          "eta_range": [
+            0.0841684426,
+            0.0842007009
+          ],
+          "eta_ok": true,
+          "residual_df_per_numerator_df": 26.0,
+          "covariate_adjusted_df2": 500,
+          "eta_with_covariate_adjusted_df": 0.0872581234,
+          "p_with_covariate_adjusted_df": 0.0006959235
+        }
+      ],
+      "adjusted_test_count": 7
+    },
+    "within_participant_d": [
+      {
+        "label": "16 vs 32 bathers",
+        "reported_d": 6.772,
+        "d_average_variance": 5.0271560087,
+        "rounding_range": [
+          5.002318268,
+          5.052160728
+        ],
+        "implied_denominator": 1.0070880095
+      },
+      {
+        "label": "16 vs 48 bathers",
+        "reported_d": 7.87,
+        "d_average_variance": 7.9311897677,
+        "rounding_range": [
+          7.8821579542,
+          7.9807056497
+        ],
+        "implied_denominator": 1.0076238882
+      }
+    ],
+    "tests": [
+      {
+        "label": "detection-experience",
+        "test": "r=.804, n=111",
+        "reported_p": "< .001",
+        "p": 0.0,
+        "p_range": [
+          0.0,
+          0.0
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "detection-WMC",
+        "test": "r=.532, n=111",
+        "reported_p": "< .001",
+        "p": 1.9e-09,
+        "p_range": [
+          1.8e-09,
+          1.9e-09
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "detection-planning",
+        "test": "r=.258, n=111",
+        "reported_p": "< .01",
+        "p": 0.0062593916,
+        "p_range": [
+          0.0061558914,
+          0.0063644336
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "detection-reasoning",
+        "test": "r=.133, n=111",
+        "reported_p": "> .05",
+        "p": 0.1640525394,
+        "p_range": [
+          0.1624589548,
+          0.1656577092
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "experience-WMC",
+        "test": "r=.485, n=111",
+        "reported_p": "< .001",
+        "p": 6.87e-08,
+        "p_range": [
+          6.63e-08,
+          7.12e-08
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "experience-planning",
+        "test": "r=.234, n=111",
+        "reported_p": "< .05",
+        "p": 0.0134413887,
+        "p_range": [
+          0.0132384558,
+          0.0136470271
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "experience-reasoning",
+        "test": "r=.133, n=111",
+        "reported_p": "< .05",
+        "p": 0.1640525394,
+        "p_range": [
+          0.1624589548,
+          0.1656577092
+        ],
+        "p_ok": false
+      },
+      {
+        "label": "step 1 experience",
+        "test": "t(109)=14.129",
+        "reported_p": "= .000",
+        "p": 0.0,
+        "p_range": [
+          0.0,
+          0.0
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "step 2 experience",
+        "test": "t(106)=10.250",
+        "reported_p": "= .000",
+        "p": 0.0,
+        "p_range": [
+          0.0,
+          0.0
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "WMC",
+        "test": "t(106)=3.108",
+        "reported_p": "= .002",
+        "p": 0.0024183324,
+        "p_range": [
+          0.0024145896,
+          0.0024220807
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "planning",
+        "test": "t(106)=1.707",
+        "reported_p": "= .091",
+        "p": 0.0907498088,
+        "p_range": [
+          0.0906565647,
+          0.0908431311
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "reasoning",
+        "test": "t(106)=.250",
+        "reported_p": "= .803",
+        "p": 0.8030712188,
+        "p_range": [
+          0.802685596,
+          0.8034568903
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "regression step 1",
+        "test": "F(1,109)=199.632",
+        "df1": 1,
+        "df2": 109,
+        "F": 199.632,
+        "reported_p": "= .000",
+        "p": 0.0,
+        "p_range": [
+          0.0,
+          0.0
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "regression change",
+        "test": "F(3,106)=3.942",
+        "df1": 3,
+        "df2": 106,
+        "F": 3.942,
+        "reported_p": "= .010",
+        "p": 0.0103815906,
+        "p_range": [
+          0.0103750913,
+          0.010388094
+        ],
+        "p_ok": true
+      },
+      {
+        "label": "WMC main",
+        "test": "F(1,25)=56.278",
+        "df1": 1,
+        "df2": 25,
+        "F": 56.278,
+        "reported_p": "< .001",
+        "p": 7.43e-08,
+        "p_range": [
+          7.43e-08,
+          7.43e-08
+        ],
+        "p_ok": true,
+        "reported_eta": ".692",
+        "eta": 0.6924136913,
+        "eta_range": [
+          0.6924117991,
+          0.6924155835
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 25,
+        "eta_with_covariate_adjusted_df": 0.6924136913,
+        "p_with_covariate_adjusted_df": 7.43e-08
+      },
+      {
+        "label": "time main",
+        "test": "F(10,250)=12.605",
+        "df1": 10,
+        "df2": 250,
+        "F": 12.605,
+        "reported_p": "< .001",
+        "p": 0.0,
+        "p_range": [
+          0.0,
+          0.0
+        ],
+        "p_ok": true,
+        "reported_eta": ".335",
+        "eta": 0.3351947879,
+        "eta_range": [
+          0.3351859485,
+          0.3352036271
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 250,
+        "eta_with_covariate_adjusted_df": 0.3351947879,
+        "p_with_covariate_adjusted_df": 0.0
+      },
+      {
+        "label": "bather main",
+        "test": "F(2,50)=763.231",
+        "df1": 2,
+        "df2": 50,
+        "F": 763.231,
+        "reported_p": "< .001",
+        "p": 0.0,
+        "p_range": [
+          0.0,
+          0.0
+        ],
+        "p_ok": true,
+        "reported_eta": ".968",
+        "eta": 0.9682834093,
+        "eta_range": [
+          0.9682833892,
+          0.9682834294
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 50,
+        "eta_with_covariate_adjusted_df": 0.9682834093,
+        "p_with_covariate_adjusted_df": 0.0
+      },
+      {
+        "label": "WMC x time",
+        "test": "F(10,260)=3.806",
+        "df1": 10,
+        "df2": 260,
+        "F": 3.806,
+        "reported_p": "< .001",
+        "p": 8.22792e-05,
+        "p_range": [
+          8.21352e-05,
+          8.24236e-05
+        ],
+        "p_ok": true,
+        "reported_eta": ".128",
+        "eta": 0.1276924109,
+        "eta_range": [
+          0.1276777776,
+          0.1277070438
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 26.0,
+        "covariate_adjusted_df2": 250,
+        "eta_with_covariate_adjusted_df": 0.1321252517,
+        "p_with_covariate_adjusted_df": 8.46813e-05
+      },
+      {
+        "label": "WMC x bather",
+        "test": "F(2,52)=26.774",
+        "df1": 2,
+        "df2": 52,
+        "F": 26.774,
+        "reported_p": "< .001",
+        "p": 1.01e-08,
+        "p_range": [
+          1.01e-08,
+          1.02e-08
+        ],
+        "p_ok": true,
+        "reported_eta": ".507",
+        "eta": 0.5073331565,
+        "eta_range": [
+          0.5073284887,
+          0.5073378241
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 26.0,
+        "covariate_adjusted_df2": 50,
+        "eta_with_covariate_adjusted_df": 0.5171321513,
+        "p_with_covariate_adjusted_df": 1.25e-08
+      },
+      {
+        "label": "time x bather",
+        "test": "F(20,520)=5.516",
+        "df1": 20,
+        "df2": 520,
+        "F": 5.516,
+        "reported_p": "< .001",
+        "p": 0.0,
+        "p_range": [
+          0.0,
+          0.0
+        ],
+        "p_ok": true,
+        "reported_eta": ".175",
+        "eta": 0.1750222109,
+        "eta_range": [
+          0.1750091225,
+          0.175035299
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 26.0,
+        "covariate_adjusted_df2": 500,
+        "eta_with_covariate_adjusted_df": 0.1807576353,
+        "p_with_covariate_adjusted_df": 0.0
+      },
+      {
+        "label": "three-way",
+        "test": "F(20,520)=2.390",
+        "df1": 20,
+        "df2": 520,
+        "F": 2.39,
+        "reported_p": "< .001",
+        "p": 0.000685312,
+        "p_range": [
+          0.0006832863,
+          0.0006873436
+        ],
+        "p_ok": true,
+        "reported_eta": ".084",
+        "eta": 0.084184572,
+        "eta_range": [
+          0.0841684426,
+          0.0842007009
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 26.0,
+        "covariate_adjusted_df2": 500,
+        "eta_with_covariate_adjusted_df": 0.0872581234,
+        "p_with_covariate_adjusted_df": 0.0006959235
+      },
+      {
+        "label": "covariate between",
+        "test": "F(1,25)=6.005",
+        "df1": 1,
+        "df2": 25,
+        "F": 6.005,
+        "reported_p": "< .05",
+        "p": 0.0216064031,
+        "p_range": [
+          0.0216014958,
+          0.0216113115
+        ],
+        "p_ok": true,
+        "reported_eta": ".194",
+        "eta": 0.193678439,
+        "eta_range": [
+          0.1936654357,
+          0.1936914418
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 25,
+        "eta_with_covariate_adjusted_df": 0.193678439,
+        "p_with_covariate_adjusted_df": 0.0216064031
+      },
+      {
+        "label": "covariate x bather",
+        "test": "F(2,50)=2.527",
+        "df1": 2,
+        "df2": 50,
+        "F": 2.527,
+        "reported_p": "> .05",
+        "p": 0.0900592125,
+        "p_range": [
+          0.0900183263,
+          0.090100118
+        ],
+        "p_ok": true,
+        "reported_eta": ".092",
+        "eta": 0.0918007774,
+        "eta_range": [
+          0.0917842806,
+          0.0918172736
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 50,
+        "eta_with_covariate_adjusted_df": 0.0918007774,
+        "p_with_covariate_adjusted_df": 0.0900592125
+      },
+      {
+        "label": "covariate x time",
+        "test": "F(10,250)=1.666",
+        "df1": 10,
+        "df2": 250,
+        "F": 1.666,
+        "reported_p": "> .05",
+        "p": 0.0891541871,
+        "p_range": [
+          0.0890305777,
+          0.0892779495
+        ],
+        "p_ok": true,
+        "reported_eta": ".031",
+        "eta": 0.0624765619,
+        "eta_range": [
+          0.0624589826,
+          0.0624941406
+        ],
+        "eta_ok": false,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 250,
+        "eta_with_covariate_adjusted_df": 0.0624765619,
+        "p_with_covariate_adjusted_df": 0.0891541871
+      },
+      {
+        "label": "covariate x three-way",
+        "test": "F(20,500)=1.510",
+        "df1": 20,
+        "df2": 500,
+        "F": 1.51,
+        "reported_p": "> .05",
+        "p": 0.0723805067,
+        "p_range": [
+          0.0722203091,
+          0.0725410127
+        ],
+        "p_ok": true,
+        "reported_eta": ".057",
+        "eta": 0.0569596379,
+        "eta_range": [
+          0.056941851,
+          0.056977424
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 500,
+        "eta_with_covariate_adjusted_df": 0.0569596379,
+        "p_with_covariate_adjusted_df": 0.0723805067
+      }
+    ],
+    "experiment2": [
+      {
+        "label": "WMC main",
+        "test": "F(1,25)=56.278",
+        "df1": 1,
+        "df2": 25,
+        "F": 56.278,
+        "reported_p": "< .001",
+        "p": 7.43e-08,
+        "p_range": [
+          7.43e-08,
+          7.43e-08
+        ],
+        "p_ok": true,
+        "reported_eta": ".692",
+        "eta": 0.6924136913,
+        "eta_range": [
+          0.6924117991,
+          0.6924155835
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 25,
+        "eta_with_covariate_adjusted_df": 0.6924136913,
+        "p_with_covariate_adjusted_df": 7.43e-08
+      },
+      {
+        "label": "time main",
+        "test": "F(10,250)=12.605",
+        "df1": 10,
+        "df2": 250,
+        "F": 12.605,
+        "reported_p": "< .001",
+        "p": 0.0,
+        "p_range": [
+          0.0,
+          0.0
+        ],
+        "p_ok": true,
+        "reported_eta": ".335",
+        "eta": 0.3351947879,
+        "eta_range": [
+          0.3351859485,
+          0.3352036271
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 250,
+        "eta_with_covariate_adjusted_df": 0.3351947879,
+        "p_with_covariate_adjusted_df": 0.0
+      },
+      {
+        "label": "bather main",
+        "test": "F(2,50)=763.231",
+        "df1": 2,
+        "df2": 50,
+        "F": 763.231,
+        "reported_p": "< .001",
+        "p": 0.0,
+        "p_range": [
+          0.0,
+          0.0
+        ],
+        "p_ok": true,
+        "reported_eta": ".968",
+        "eta": 0.9682834093,
+        "eta_range": [
+          0.9682833892,
+          0.9682834294
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 50,
+        "eta_with_covariate_adjusted_df": 0.9682834093,
+        "p_with_covariate_adjusted_df": 0.0
+      },
+      {
+        "label": "WMC x time",
+        "test": "F(10,260)=3.806",
+        "df1": 10,
+        "df2": 260,
+        "F": 3.806,
+        "reported_p": "< .001",
+        "p": 8.22792e-05,
+        "p_range": [
+          8.21352e-05,
+          8.24236e-05
+        ],
+        "p_ok": true,
+        "reported_eta": ".128",
+        "eta": 0.1276924109,
+        "eta_range": [
+          0.1276777776,
+          0.1277070438
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 26.0,
+        "covariate_adjusted_df2": 250,
+        "eta_with_covariate_adjusted_df": 0.1321252517,
+        "p_with_covariate_adjusted_df": 8.46813e-05
+      },
+      {
+        "label": "WMC x bather",
+        "test": "F(2,52)=26.774",
+        "df1": 2,
+        "df2": 52,
+        "F": 26.774,
+        "reported_p": "< .001",
+        "p": 1.01e-08,
+        "p_range": [
+          1.01e-08,
+          1.02e-08
+        ],
+        "p_ok": true,
+        "reported_eta": ".507",
+        "eta": 0.5073331565,
+        "eta_range": [
+          0.5073284887,
+          0.5073378241
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 26.0,
+        "covariate_adjusted_df2": 50,
+        "eta_with_covariate_adjusted_df": 0.5171321513,
+        "p_with_covariate_adjusted_df": 1.25e-08
+      },
+      {
+        "label": "time x bather",
+        "test": "F(20,520)=5.516",
+        "df1": 20,
+        "df2": 520,
+        "F": 5.516,
+        "reported_p": "< .001",
+        "p": 0.0,
+        "p_range": [
+          0.0,
+          0.0
+        ],
+        "p_ok": true,
+        "reported_eta": ".175",
+        "eta": 0.1750222109,
+        "eta_range": [
+          0.1750091225,
+          0.175035299
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 26.0,
+        "covariate_adjusted_df2": 500,
+        "eta_with_covariate_adjusted_df": 0.1807576353,
+        "p_with_covariate_adjusted_df": 0.0
+      },
+      {
+        "label": "three-way",
+        "test": "F(20,520)=2.390",
+        "df1": 20,
+        "df2": 520,
+        "F": 2.39,
+        "reported_p": "< .001",
+        "p": 0.000685312,
+        "p_range": [
+          0.0006832863,
+          0.0006873436
+        ],
+        "p_ok": true,
+        "reported_eta": ".084",
+        "eta": 0.084184572,
+        "eta_range": [
+          0.0841684426,
+          0.0842007009
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 26.0,
+        "covariate_adjusted_df2": 500,
+        "eta_with_covariate_adjusted_df": 0.0872581234,
+        "p_with_covariate_adjusted_df": 0.0006959235
+      },
+      {
+        "label": "covariate between",
+        "test": "F(1,25)=6.005",
+        "df1": 1,
+        "df2": 25,
+        "F": 6.005,
+        "reported_p": "< .05",
+        "p": 0.0216064031,
+        "p_range": [
+          0.0216014958,
+          0.0216113115
+        ],
+        "p_ok": true,
+        "reported_eta": ".194",
+        "eta": 0.193678439,
+        "eta_range": [
+          0.1936654357,
+          0.1936914418
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 25,
+        "eta_with_covariate_adjusted_df": 0.193678439,
+        "p_with_covariate_adjusted_df": 0.0216064031
+      },
+      {
+        "label": "covariate x bather",
+        "test": "F(2,50)=2.527",
+        "df1": 2,
+        "df2": 50,
+        "F": 2.527,
+        "reported_p": "> .05",
+        "p": 0.0900592125,
+        "p_range": [
+          0.0900183263,
+          0.090100118
+        ],
+        "p_ok": true,
+        "reported_eta": ".092",
+        "eta": 0.0918007774,
+        "eta_range": [
+          0.0917842806,
+          0.0918172736
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 50,
+        "eta_with_covariate_adjusted_df": 0.0918007774,
+        "p_with_covariate_adjusted_df": 0.0900592125
+      },
+      {
+        "label": "covariate x time",
+        "test": "F(10,250)=1.666",
+        "df1": 10,
+        "df2": 250,
+        "F": 1.666,
+        "reported_p": "> .05",
+        "p": 0.0891541871,
+        "p_range": [
+          0.0890305777,
+          0.0892779495
+        ],
+        "p_ok": true,
+        "reported_eta": ".031",
+        "eta": 0.0624765619,
+        "eta_range": [
+          0.0624589826,
+          0.0624941406
+        ],
+        "eta_ok": false,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 250,
+        "eta_with_covariate_adjusted_df": 0.0624765619,
+        "p_with_covariate_adjusted_df": 0.0891541871
+      },
+      {
+        "label": "covariate x three-way",
+        "test": "F(20,500)=1.510",
+        "df1": 20,
+        "df2": 500,
+        "F": 1.51,
+        "reported_p": "> .05",
+        "p": 0.0723805067,
+        "p_range": [
+          0.0722203091,
+          0.0725410127
+        ],
+        "p_ok": true,
+        "reported_eta": ".057",
+        "eta": 0.0569596379,
+        "eta_range": [
+          0.056941851,
+          0.056977424
+        ],
+        "eta_ok": true,
+        "residual_df_per_numerator_df": 25.0,
+        "covariate_adjusted_df2": 500,
+        "eta_with_covariate_adjusted_df": 0.0569596379,
+        "p_with_covariate_adjusted_df": 0.0723805067
+      }
+    ]
+  },
+  "ejop": {
+    "dataset": {
+      "participants": 25,
+      "columns": 49,
+      "missing_values": 0,
+      "unique_ids": 25,
+      "duplicate_rows_excluding_ids": 0,
+      "workbook_vs_jasp_differing_columns": []
+    },
+    "summary": {
+      "condition_records": 50,
+      "inconsistent_condition_records": 12,
+      "inconsistent_participants": 7,
+      "consistent_participants": 18,
+      "inconsistent_ids": [
+        "P4",
+        "P5",
+        "P9",
+        "P13",
+        "P21",
+        "P30",
+        "P32"
+      ]
+    },
+    "segment_sizes": {
+      "35": [
+        12,
+        12,
+        11
+      ],
+      "45": [
+        15,
+        15,
+        15
+      ]
+    },
+    "mismatched_records": [
+      {
+        "excel_row": 4,
+        "id": "P4",
+        "10:20": {
+          "count": 11,
+          "percentage": 31.4,
+          "video_hazards": 35,
+          "segment_percentages": [
+            33.3,
+            26.7,
+            13.3
+          ],
+          "reconstructed_segment_counts": [
+            4,
+            null,
+            null
+          ],
+          "reconstructed_sum": null,
+          "consistent": false,
+          "other_video_hazards": 45,
+          "reconstructed_with_other_video": [
+            5,
+            4,
+            2
+          ],
+          "sum_with_other_video": 11
+        },
+        "natural": {
+          "count": 7,
+          "percentage": 15.6,
+          "video_hazards": 45,
+          "segment_percentages": [
+            8.3,
+            41.7,
+            9.1
+          ],
+          "reconstructed_segment_counts": [
+            null,
+            null,
+            null
+          ],
+          "reconstructed_sum": null,
+          "consistent": false,
+          "other_video_hazards": 35,
+          "reconstructed_with_other_video": [
+            1,
+            5,
+            1
+          ],
+          "sum_with_other_video": 7
+        }
+      },
+      {
+        "excel_row": 5,
+        "id": "P5",
+        "10:20": {
+          "count": 26,
+          "percentage": 74.3,
+          "video_hazards": 35,
+          "segment_percentages": [
+            66.7,
+            60.0,
+            46.7
+          ],
+          "reconstructed_segment_counts": [
+            8,
+            null,
+            null
+          ],
+          "reconstructed_sum": null,
+          "consistent": false,
+          "other_video_hazards": 45,
+          "reconstructed_with_other_video": [
+            10,
+            9,
+            7
+          ],
+          "sum_with_other_video": 26
+        },
+        "natural": {
+          "count": 21,
+          "percentage": 46.7,
+          "video_hazards": 45,
+          "segment_percentages": [
+            50.0,
+            66.7,
+            63.6
+          ],
+          "reconstructed_segment_counts": [
+            null,
+            10,
+            null
+          ],
+          "reconstructed_sum": null,
+          "consistent": false,
+          "other_video_hazards": 35,
+          "reconstructed_with_other_video": [
+            6,
+            8,
+            7
+          ],
+          "sum_with_other_video": 21
+        }
+      },
+      {
+        "excel_row": 7,
+        "id": "P9",
+        "10:20": {
+          "count": 22,
+          "percentage": 62.9,
+          "video_hazards": 35,
+          "segment_percentages": [
+            58.3,
+            66.7,
+            54.5
+          ],
+          "reconstructed_segment_counts": [
+            7,
+            8,
+            6
+          ],
+          "reconstructed_sum": 21,
+          "consistent": false,
+          "other_video_hazards": 45,
+          "reconstructed_with_other_video": [
+            null,
+            10,
+            null
+          ],
+          "sum_with_other_video": null
+        },
+        "natural": {
+          "count": 22,
+          "percentage": 48.9,
+          "video_hazards": 45,
+          "segment_percentages": [
+            46.7,
+            66.7,
+            33.3
+          ],
+          "reconstructed_segment_counts": [
+            7,
+            10,
+            5
+          ],
+          "reconstructed_sum": 22,
+          "consistent": true,
+          "other_video_hazards": 35,
+          "reconstructed_with_other_video": [
+            null,
+            8,
+            null
+          ],
+          "sum_with_other_video": null
+        }
+      },
+      {
+        "excel_row": 10,
+        "id": "P13",
+        "10:20": {
+          "count": 16,
+          "percentage": 45.7,
+          "video_hazards": 35,
+          "segment_percentages": [
+            33.3,
+            58.3,
+            45.5
+          ],
+          "reconstructed_segment_counts": [
+            4,
+            7,
+            5
+          ],
+          "reconstructed_sum": 16,
+          "consistent": true,
+          "other_video_hazards": 45,
+          "reconstructed_with_other_video": [
+            5,
+            null,
+            null
+          ],
+          "sum_with_other_video": null
+        },
+        "natural": {
+          "count": 21,
+          "percentage": 46.7,
+          "video_hazards": 45,
+          "segment_percentages": [
+            33.3,
+            80.0,
+            20.0
+          ],
+          "reconstructed_segment_counts": [
+            5,
+            12,
+            3
+          ],
+          "reconstructed_sum": 20,
+          "consistent": false,
+          "other_video_hazards": 35,
+          "reconstructed_with_other_video": [
+            4,
+            null,
+            null
+          ],
+          "sum_with_other_video": null
+        }
+      },
+      {
+        "excel_row": 16,
+        "id": "P21",
+        "10:20": {
+          "count": 35,
+          "percentage": 100.0,
+          "video_hazards": 35,
+          "segment_percentages": [
+            80.0,
+            93.3,
+            60.0
+          ],
+          "reconstructed_segment_counts": [
+            null,
+            null,
+            null
+          ],
+          "reconstructed_sum": null,
+          "consistent": false,
+          "other_video_hazards": 45,
+          "reconstructed_with_other_video": [
+            12,
+            14,
+            9
+          ],
+          "sum_with_other_video": 35
+        },
+        "natural": {
+          "count": 26,
+          "percentage": 57.8,
+          "video_hazards": 45,
+          "segment_percentages": [
+            66.7,
+            66.7,
+            90.9
+          ],
+          "reconstructed_segment_counts": [
+            10,
+            10,
+            null
+          ],
+          "reconstructed_sum": null,
+          "consistent": false,
+          "other_video_hazards": 35,
+          "reconstructed_with_other_video": [
+            8,
+            8,
+            10
+          ],
+          "sum_with_other_video": 26
+        }
+      },
+      {
+        "excel_row": 24,
+        "id": "P30",
+        "10:20": {
+          "count": 15,
+          "percentage": 42.9,
+          "video_hazards": 35,
+          "segment_percentages": [
+            40.0,
+            53.3,
+            53.3
+          ],
+          "reconstructed_segment_counts": [
+            null,
+            null,
+            null
+          ],
+          "reconstructed_sum": null,
+          "consistent": false,
+          "other_video_hazards": 45,
+          "reconstructed_with_other_video": [
+            6,
+            8,
+            8
+          ],
+          "sum_with_other_video": 22
+        },
+        "natural": {
+          "count": 22,
+          "percentage": 48.9,
+          "video_hazards": 45,
+          "segment_percentages": [
+            50.0,
+            33.3,
+            45.5
+          ],
+          "reconstructed_segment_counts": [
+            null,
+            5,
+            null
+          ],
+          "reconstructed_sum": null,
+          "consistent": false,
+          "other_video_hazards": 35,
+          "reconstructed_with_other_video": [
+            6,
+            4,
+            5
+          ],
+          "sum_with_other_video": 15
+        }
+      },
+      {
+        "excel_row": 26,
+        "id": "P32",
+        "10:20": {
+          "count": 34,
+          "percentage": 97.1,
+          "video_hazards": 35,
+          "segment_percentages": [
+            41.7,
+            66.7,
+            81.8
+          ],
+          "reconstructed_segment_counts": [
+            5,
+            8,
+            9
+          ],
+          "reconstructed_sum": 22,
+          "consistent": false,
+          "other_video_hazards": 45,
+          "reconstructed_with_other_video": [
+            null,
+            10,
+            null
+          ],
+          "sum_with_other_video": null
+        },
+        "natural": {
+          "count": 22,
+          "percentage": 48.9,
+          "video_hazards": 45,
+          "segment_percentages": [
+            73.3,
+            86.7,
+            66.7
+          ],
+          "reconstructed_segment_counts": [
+            11,
+            13,
+            10
+          ],
+          "reconstructed_sum": 34,
+          "consistent": false,
+          "other_video_hazards": 35,
+          "reconstructed_with_other_video": [
+            null,
+            null,
+            null
+          ],
+          "sum_with_other_video": null
+        }
+      }
+    ],
+    "time_effect_original": {
+      "F": 3.2951316448,
+      "df": [
+        2,
+        48
+      ],
+      "p": 0.0456063339,
+      "eta": 0.120722321,
+      "pooled_posthoc_t": 2.5393874774,
+      "pooled_posthoc_bonferroni_p": 0.0431967988
+    },
+    "sensitivity": {
+      "swapped_participants": [
+        "P30"
+      ],
+      "result": {
+        "F": 2.8367012679,
+        "df": [
+          2,
+          48
+        ],
+        "p": 0.0684810856,
+        "eta": 0.1057023082,
+        "pooled_posthoc_t": 2.3807936343,
+        "pooled_posthoc_bonferroni_p": 0.0638762261
+      }
+    },
+    "frustration": {
+      "reported_t": 0.986,
+      "df": 24,
+      "reported_p": 0.197,
+      "reported_d": 0.197,
+      "two_tailed_from_reported_t": 0.3339698036,
+      "one_tailed_from_reported_t": 0.1669849018,
+      "rounding_range": [
+        0.3337295269,
+        0.3342101989
+      ],
+      "t_from_jasp_data": 0.9864947306,
+      "p_from_jasp_data": 0.3337320586,
+      "p_saved_in_jasp": 0.3337320586
+    },
+    "natural_fixations": {
+      "mean": 3780.64,
+      "median": 3795.0,
+      "text_mean": 3781,
+      "table2_mean": 3795,
+      "table2_median": 3795
+    }
+  },
+  "ssci": {
+    "tests": [
+      {
+        "location": "p. 5",
+        "label": "Correct detections, pre/post",
+        "t": -1.99,
+        "df": 15,
+        "reported_fdr": 0.02,
+        "two_tailed": 0.0651391802,
+        "one_tailed": 0.0325695901,
+        "minimum_one_tailed_under_rounding": 0.0322697917,
+        "compatible_with_two_tailed_adjustment": false,
+        "compatible_with_one_tailed_adjustment": false
+      },
+      {
+        "location": "p. 5",
+        "label": "Effort, pre/post",
+        "t": 2.88,
+        "df": 15,
+        "reported_fdr": 0.02,
+        "two_tailed": 0.0114495492,
+        "one_tailed": 0.0057247746,
+        "minimum_one_tailed_under_rounding": 0.0056670689,
+        "compatible_with_two_tailed_adjustment": true,
+        "compatible_with_one_tailed_adjustment": true
+      },
+      {
+        "location": "p. 6",
+        "label": "D6 pre/post",
+        "t": 3.72,
+        "df": 15,
+        "reported_fdr": 0.003,
+        "two_tailed": 0.0020532482,
+        "one_tailed": 0.0010266241,
+        "minimum_one_tailed_under_rounding": 0.001016168,
+        "compatible_with_two_tailed_adjustment": true,
+        "compatible_with_one_tailed_adjustment": true
+      },
+      {
+        "location": "p. 6",
+        "label": "D6 pre/lifeguards",
+        "t": 2.79,
+        "df": 15,
+        "reported_fdr": 0.047,
+        "two_tailed": 0.0137339679,
+        "one_tailed": 0.0068669839,
+        "minimum_one_tailed_under_rounding": 0.0067980876,
+        "compatible_with_two_tailed_adjustment": true,
+        "compatible_with_one_tailed_adjustment": true
+      },
+      {
+        "location": "p. 6",
+        "label": "R1 pre/post",
+        "t": -2.07,
+        "df": 15,
+        "reported_fdr": 0.026,
+        "two_tailed": 0.0561288751,
+        "one_tailed": 0.0280644375,
+        "minimum_one_tailed_under_rounding": 0.0278027555,
+        "compatible_with_two_tailed_adjustment": false,
+        "compatible_with_one_tailed_adjustment": false
+      },
+      {
+        "location": "p. 6",
+        "label": "R2 pre/post",
+        "t": 1.75,
+        "df": 15,
+        "reported_fdr": 0.046,
+        "two_tailed": 0.1005401794,
+        "one_tailed": 0.0502700897,
+        "minimum_one_tailed_under_rounding": 0.0498280398,
+        "compatible_with_two_tailed_adjustment": false,
+        "compatible_with_one_tailed_adjustment": false
+      },
+      {
+        "location": "p. 6",
+        "label": "R2 pre/lifeguards",
+        "t": 1.74,
+        "df": 15,
+        "reported_fdr": 0.044,
+        "two_tailed": 0.1023290569,
+        "one_tailed": 0.0511645284,
+        "minimum_one_tailed_under_rounding": 0.0507155792,
+        "compatible_with_two_tailed_adjustment": false,
+        "compatible_with_one_tailed_adjustment": false
+      },
+      {
+        "location": "p. 7",
+        "label": "R6 pre/post",
+        "t": -2.48,
+        "df": 15,
+        "reported_fdr": 0.009,
+        "two_tailed": 0.0254915997,
+        "one_tailed": 0.0127457998,
+        "minimum_one_tailed_under_rounding": 0.0126208336,
+        "compatible_with_two_tailed_adjustment": false,
+        "compatible_with_one_tailed_adjustment": false
+      },
+      {
+        "location": "p. 7",
+        "label": "R6 pre/lifeguards",
+        "t": -2.19,
+        "df": 15,
+        "reported_fdr": 0.021,
+        "two_tailed": 0.0447407745,
+        "one_tailed": 0.0223703873,
+        "minimum_one_tailed_under_rounding": 0.0221581513,
+        "compatible_with_two_tailed_adjustment": false,
+        "compatible_with_one_tailed_adjustment": false
+      }
+    ],
+    "discrepant_count": 6,
+    "network_correlations_conditional": [
+      {
+        "state": "D1",
+        "r": 0.23,
+        "assumed_n": 105,
+        "p": 0.0182590226,
+        "threshold": 0.0008333333
+      },
+      {
+        "state": "D1",
+        "r": 0.25,
+        "assumed_n": 105,
+        "p": 0.0101097753,
+        "threshold": 0.0008333333
+      }
+    ],
+    "imaging_degrees_of_freedom": {
+      "lifeguards": 18,
+      "controls": 16,
+      "printed_df": 15,
+      "paired_df": 15,
+      "independent_equal_variance_df": 32
+    }
+  }
+}
